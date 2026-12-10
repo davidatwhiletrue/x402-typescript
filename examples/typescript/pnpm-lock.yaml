@@ -2763,6 +2763,9 @@ importers:
       '@solana/kit':
         specifier: ^8.5.0
         version: 8.5.0(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/casper':
+        specifier: workspace:*
+        version: link:../../../../typescript/packages/mechanisms/casper
       '@x402/core':
         specifier: workspace:*
         version: link:../../../../typescript/packages/core
@@ -4070,6 +4073,9 @@ importers:
       '@solana/kit':
         specifier: ^8.5.0
         version: 8.5.0(bufferutil@4.0.9)(fastestsmallesttextencoderdecoder@1.0.22)(typescript@5.9.3)(utf-8-validate@5.0.10)
+      '@x402/casper':
+        specifier: workspace:*
+        version: link:../../../../typescript/packages/mechanisms/casper
       '@x402/core':
         specifier: workspace:*
         version: link:../../../../typescript/packages/core
